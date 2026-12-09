@@ -7,4 +7,4 @@ gemspec
 gem 'rspec', '~> 3.0'
 gem 'rubocop', require: false
 gem 'rubocop-legion', require: false
-gem 'webmock', '~> 3.0'
+gem 'webmock', '~> 4.2'
